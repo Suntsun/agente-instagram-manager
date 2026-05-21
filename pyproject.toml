@@ -1,0 +1,15 @@
+[project]
+name = "agente-instagram-manager"
+version = "0.0.1"
+description = "Agente Claude Code para crear, validar y publicar contenido en Instagram solo por API oficial."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

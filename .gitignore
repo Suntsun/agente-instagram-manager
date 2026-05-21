@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets / credenciales — NUNCA commitear
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*.token
+*.pem
+*.key
+*_secret*
+*_token*
+A.i.m credenciales/
+*credenciales*
+
+# Media y borradores locales
+files/media/*
+!files/media/.gitkeep
+files/drafts/*
+!files/drafts/.gitkeep
+# Excepción: ejemplos versionados (sin datos reales ni sensibles)
+!files/drafts/examples/
+!files/drafts/examples/**
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Notas operativas internas — no se publican en el repo
+HANDOFF_agente_instagram.md
+HANDOFF*.md

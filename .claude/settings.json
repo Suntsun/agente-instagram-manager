@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit",
+      "Write"
+    ],
+    "deny": [
+      "Bash(curl https://www.instagram.com*)",
+      "Bash(curl http://www.instagram.com*)",
+      "Bash(wget https://www.instagram.com*)",
+      "Bash(wget http://www.instagram.com*)",
+      "Bash(pip install selenium*)",
+      "Bash(pip install playwright*)",
+      "Bash(pip install instaloader*)",
+      "Bash(pip install instagrapi*)",
+      "Bash(npm install puppeteer*)",
+      "Bash(npm install playwright*)"
+    ]
+  },
+  "hooks": {}
+}

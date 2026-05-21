@@ -1,0 +1,17 @@
+{
+  "id": "20260519-1100-ejemplo-planificacion",
+  "type": "feed_vertical",
+  "objective": "educar",
+  "caption": "Tres ideas para planificar la semana sin agobios:\n\n1. Elige UN objetivo principal por semana. Si todo es prioritario, nada lo es.\n2. Bloquea dos horas seguidas para lo más complejo, idealmente por la mañana.\n3. Deja una franja vacía. La semana siempre se rebela.\n\n¿Cuál vas a probar esta semana?",
+  "hashtags": [
+    "#productividad",
+    "#planificacionsemanal",
+    "#rutinas",
+    "#enfoque",
+    "#trabajoenfocado"
+  ],
+  "cta": "Cuéntanos en comentarios cuál vas a probar.",
+  "media_path": "files/media/ejemplo_planificacion.jpg",
+  "image_url": "https://example.com/placeholder/ejemplo_planificacion.jpg",
+  "confirmed_by_user": false
+}
